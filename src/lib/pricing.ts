@@ -1,0 +1,18 @@
+import { ModelPrice } from './types';
+// Starter estimates only. Verify every rate against the linked official pricing page before submission.
+// USD per 1M tokens. Do not present these estimates as audited live prices.
+export const PRICES: ModelPrice[] = [
+ {provider:'OpenAI',model:'GPT-4.1',input:2,output:8,cacheRead:.5,cacheWrite:2,batchDiscount:.5,tier:'frontier',tasks:['chat','code','rag','agentic'],source:'https://openai.com/api/pricing/',checked:'UNVERIFIED - confirm before submission'},
+ {provider:'OpenAI',model:'GPT-4.1 mini',input:.4,output:1.6,cacheRead:.1,cacheWrite:.4,batchDiscount:.5,tier:'mid',tasks:['chat','classification','summarisation','code','rag'],source:'https://openai.com/api/pricing/',checked:'UNVERIFIED - confirm before submission'},
+ {provider:'OpenAI',model:'GPT-4.1 nano',input:.1,output:.4,cacheRead:.025,cacheWrite:.1,batchDiscount:.5,tier:'small',tasks:['classification','summarisation'],source:'https://openai.com/api/pricing/',checked:'UNVERIFIED - confirm before submission'},
+ {provider:'Anthropic',model:'Claude Sonnet',input:3,output:15,cacheRead:.3,cacheWrite:3,batchDiscount:.5,tier:'frontier',tasks:['chat','code','rag','agentic'],source:'https://www.anthropic.com/pricing#api',checked:'UNVERIFIED - confirm before submission'},
+ {provider:'Anthropic',model:'Claude Haiku',input:.8,output:4,cacheRead:.08,cacheWrite:.8,batchDiscount:.5,tier:'mid',tasks:['chat','classification','summarisation'],source:'https://www.anthropic.com/pricing#api',checked:'UNVERIFIED - confirm before submission'},
+ {provider:'Google',model:'Gemini Pro',input:1.25,output:5,cacheRead:.125,cacheWrite:1.25,batchDiscount:.5,tier:'frontier',tasks:['chat','code','rag','agentic'],source:'https://ai.google.dev/gemini-api/docs/pricing',checked:'UNVERIFIED - confirm before submission'},
+ {provider:'Google',model:'Gemini Flash',input:.1,output:.4,cacheRead:.025,cacheWrite:.1,batchDiscount:.5,tier:'mid',tasks:['chat','classification','summarisation','code','rag'],source:'https://ai.google.dev/gemini-api/docs/pricing',checked:'UNVERIFIED - confirm before submission'},
+ {provider:'Mistral',model:'Mistral Large',input:2,output:6,cacheRead:2,cacheWrite:2,batchDiscount:0,tier:'frontier',tasks:['chat','code','rag','agentic'],source:'https://mistral.ai/pricing',checked:'UNVERIFIED - confirm before submission'},
+ {provider:'Mistral',model:'Mistral Small',input:.1,output:.3,cacheRead:.1,cacheWrite:.1,batchDiscount:0,tier:'small',tasks:['classification','summarisation','chat'],source:'https://mistral.ai/pricing',checked:'UNVERIFIED - confirm before submission'},
+ {provider:'DeepSeek',model:'DeepSeek Reasoner',input:.55,output:2.19,cacheRead:.14,cacheWrite:.55,batchDiscount:0,tier:'frontier',tasks:['code','agentic','rag'],source:'https://api-docs.deepseek.com/quick_start/pricing',checked:'UNVERIFIED - confirm before submission'},
+ {provider:'DeepSeek',model:'DeepSeek Chat',input:.27,output:1.1,cacheRead:.07,cacheWrite:.27,batchDiscount:0,tier:'mid',tasks:['chat','classification','summarisation','code'],source:'https://api-docs.deepseek.com/quick_start/pricing',checked:'UNVERIFIED - confirm before submission'},
+ {provider:'Groq (hosted open-weight)',model:'Llama 3.3 70B',input:.59,output:.79,cacheRead:.59,cacheWrite:.59,batchDiscount:0,tier:'mid',tasks:['chat','classification','summarisation','code','rag'],source:'https://groq.com/pricing/',checked:'UNVERIFIED - confirm before submission'},
+ {provider:'Groq (hosted open-weight)',model:'Llama 3.1 8B',input:.05,output:.08,cacheRead:.05,cacheWrite:.05,batchDiscount:0,tier:'small',tasks:['classification','summarisation'],source:'https://groq.com/pricing/',checked:'UNVERIFIED - confirm before submission'}
+];
